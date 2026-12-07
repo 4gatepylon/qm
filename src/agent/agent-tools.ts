@@ -214,7 +214,6 @@ export function createAgentTools(ref: ToolContextRef, opts?: AgentToolsOptions):
       ...(controlTools ? { share: sharingTool("deploy") } : {}),
     }),
     ...(ref.current?.appFiles ? [resourceTool("app_files", appFileTools(kit))] : []),
-    ...(!delegateWork ? [resourceTool("code", codeTools(kit))] : []),
     memory,
     history,
     ...(!delegateWork ? [background] : []),
