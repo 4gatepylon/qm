@@ -1466,6 +1466,7 @@ export function createOrchestrator(deps: OrchestratorDeps): Orchestrator {
         sessionAuth,
         connectorEnv,
         turnContextBlocks,
+        reviewGate,
       });
       const egressTokenForTurn = await egressTokenForPolicy(resolution.egress);
       await tracePhase("turn.credentials", () =>
