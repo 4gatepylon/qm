@@ -1385,6 +1385,7 @@ export function createOrchestrator(deps: OrchestratorDeps): Orchestrator {
         aclGrantedServiceCredSlugs,
         grantedServiceCredSlugs,
         orgWideAudience,
+        reviewGate,
       });
       const {
         connectorEnv,
